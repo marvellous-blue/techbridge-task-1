@@ -225,6 +225,45 @@ h3 {
   line-height: 1.8;
 }
 
+.text-link {
+  display: inline-block;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--green);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+  transition: color 0.2s ease, text-underline-offset 0.2s ease;
+}
+
+.text-link:hover {
+  color: var(--green);
+  text-underline-offset: 9px;
+}
+
+[data-theme="dark"] .text-link {
+  text-decoration-color: var(--aqua);
+}
+
+[data-theme="dark"] .text-link:hover {
+  color: var(--aqua);
+}
+
+.text-link-light {
+  color: var(--white);
+  text-decoration-color: var(--aqua);
+}
+
+.text-link-light:hover {
+  color: var(--aqua);
+}
+
+.internship-info .text-link {
+  align-self: flex-start;
+  margin-top: 1.2rem;
+}
+
 .about,
 .programs,
 .internship,
@@ -460,6 +499,8 @@ h3 {
 [data-theme="dark"] .program-link:hover img {
   filter: none;
 }
+
+
 
 .internship {
   background: var(--dark-blue);

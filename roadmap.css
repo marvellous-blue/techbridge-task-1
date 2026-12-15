@@ -1,0 +1,504 @@
+.roadmap-page {
+  overflow-x: hidden;
+}
+
+.roadmap-page main .wrap {
+  width: min(1080px, 88%);
+  margin: auto;
+}
+
+.roadmap-hero {
+  padding: clamp(4.5rem, 9vw, 7rem) 0;
+  background: var(--dark-blue);
+}
+
+[data-theme="dark"] .roadmap-hero {
+  background: #07102F;
+}
+
+.roadmap-hero .section-label {
+  color: var(--aqua);
+}
+
+.roadmap-hero h1 {
+  max-width: 760px;
+  color: var(--white);
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.roadmap-hero h1 span {
+  color: var(--aqua);
+}
+
+.roadmap-hero-text {
+  max-width: 540px;
+  margin: 1.6rem 0 2.2rem;
+  color: var(--soft-white);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.roadmap-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 2.5rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  list-style: none;
+}
+
+.roadmap-facts li {
+  color: var(--soft-white);
+  font-size: 0.95rem;
+}
+
+.roadmap-facts strong {
+  margin-right: 0.3rem;
+  color: var(--white);
+  font-family: "Manrope", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.picker {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+}
+
+.picker h2,
+.path-head h2 {
+  color: var(--text);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.track-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.track-button {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.4rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--text);
+  font-family: "Manrope", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.track-button img {
+  width: 26px;
+  height: 26px;
+  border-radius: 0;
+}
+
+[data-theme="dark"] .track-button img {
+  filter: brightness(0) invert(1);
+}
+
+.track-button:hover {
+  border-color: var(--green);
+  transform: translateY(-3px);
+}
+
+[data-theme="dark"] .track-button:hover {
+  border-color: var(--aqua);
+}
+
+.track-button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.track-button[aria-pressed="true"] {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--navy);
+}
+
+[data-theme="dark"] .track-button[aria-pressed="true"] {
+  border-color: var(--aqua);
+  background: var(--aqua);
+}
+
+.track-button[aria-pressed="true"] img,
+[data-theme="dark"] .track-button[aria-pressed="true"] img {
+  filter: none;
+}
+
+.viewing {
+  padding: 1.6rem 1.8rem;
+  border-left: 4px solid var(--green);
+  background: var(--card);
+}
+
+[data-theme="dark"] .viewing {
+  border-left-color: var(--aqua);
+}
+
+.viewing-label {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.viewing-name {
+  margin: 0.3rem 0;
+  color: var(--text);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.viewing-note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.path-section {
+  padding: clamp(2.5rem, 5vw, 4rem) 0;
+  background: var(--card);
+}
+
+.path-head {
+  margin-bottom: 2.5rem;
+}
+
+.path-head p {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.day-path {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  list-style: none;
+}
+
+.day-path::before {
+  position: absolute;
+  top: 7px;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: var(--line);
+  content: "";
+}
+
+.day-stop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.day-stop i {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--card);
+  border-radius: 50%;
+  background: var(--green);
+}
+
+[data-theme="dark"] .day-stop i {
+  background: var(--aqua);
+}
+
+.day-stop span {
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.difficulty-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.5rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.difficulty-key li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.meter {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.meter i {
+  width: 16px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+}
+
+.meter[data-level="1"] i:nth-child(-n+1),
+.meter[data-level="2"] i:nth-child(-n+2),
+.meter[data-level="3"] i:nth-child(-n+3) {
+  background: var(--green);
+}
+
+[data-theme="dark"] .meter[data-level="1"] i:nth-child(-n+1),
+[data-theme="dark"] .meter[data-level="2"] i:nth-child(-n+2),
+[data-theme="dark"] .meter[data-level="3"] i:nth-child(-n+3) {
+  background: var(--aqua);
+}
+
+.tasks {
+  padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+.task-list {
+  position: relative;
+}
+
+.task-list::before {
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 107px;
+  width: 1px;
+  background: var(--line);
+  content: "";
+}
+
+.task-list.is-changing .task {
+  animation: showTask 0.4s ease both;
+}
+
+.task {
+  position: relative;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 2.2rem;
+  padding-bottom: 1.5rem;
+}
+
+.task:last-child {
+  padding-bottom: 0;
+}
+
+.task-day {
+  padding-top: 1.4rem;
+  color: var(--green);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-align: right;
+}
+
+[data-theme="dark"] .task-day {
+  color: var(--aqua);
+}
+
+.task-card {
+  position: relative;
+  padding: 1.5rem 1.7rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.task-card::before {
+  position: absolute;
+  top: 1.65rem;
+  left: -23px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--background);
+  border-radius: 50%;
+  background: var(--green);
+  content: "";
+}
+
+[data-theme="dark"] .task-card::before {
+  background: var(--aqua);
+}
+
+.task-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.task-number {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.task-level {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.task-card h3 {
+  margin-bottom: 0.6rem;
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.task-card p {
+  max-width: 640px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.roadmap-cta {
+  padding: 0 0 clamp(4rem, 8vw, 7rem);
+}
+
+.roadmap-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.5rem;
+  border-radius: 18px;
+  background: var(--dark-blue);
+}
+
+.roadmap-cta-box h2 {
+  margin-bottom: 0.4rem;
+  color: var(--white);
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.roadmap-cta-box p {
+  color: var(--soft-white);
+  font-size: 0.95rem;
+}
+
+@keyframes showTask {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .day-path {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem 0;
+  }
+
+  .day-path::before {
+    display: none;
+  }
+
+  .roadmap-cta-box {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .track-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .task-list::before {
+    left: 6px;
+  }
+
+  .task {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    padding-left: 1.8rem;
+  }
+
+  .task-day {
+    padding-top: 0;
+    text-align: left;
+  }
+
+  .task-card::before {
+    top: -1.6rem;
+    left: -28px;
+  }
+
+  .task-card {
+    padding: 1.3rem;
+  }
+
+  .roadmap-cta-box {
+    padding: 1.8rem 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .track-button {
+    padding: 1.1rem 1.2rem;
+    font-size: 1.05rem;
+  }
+
+  .viewing {
+    padding: 1.2rem 1.3rem;
+  }
+
+  .day-path {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .task-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .task-card h3 {
+    font-size: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roadmap-page *,
+  .roadmap-page *::before,
+  .roadmap-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

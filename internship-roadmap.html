@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose between the Data Analytics and Web Development tracks and see the full 8-task journey of the TechBridge 30-Day Practical Internship.">
+  <title>Internship Roadmap | TechBridge</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="roadmap.css">
+  <script src="script.js" defer></script>
+  <script src="roadmap.js" defer></script>
+</head>
+
+<body class="roadmap-page">
+
+  <header class="header">
+    <div class="wrap">
+
+      <a href="index.html#home" class="logo">
+        <img src="images/techbridge-logo.png" alt="TechBridge">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="primaryNav" aria-expanded="false">
+        <img class="menu-icon" src="images/icons/menu.svg" alt="">
+        <img class="close-icon" src="images/icons/close.svg" alt="">
+      </button>
+
+      <nav class="nav" id="primaryNav">
+        <a href="index.html#about">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="index.html#internship">Internship</a>
+        <a href="internship-tasks.html">Internship Tasks</a>
+        <a href="internship-roadmap.html" aria-current="pa
+        <a href="index.html#community">Community</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button class="theme" id="themeBtn" type="button" aria-label="Change theme">
+          <img class="moon" src="images/icons/moon.svg" alt="">
+          <img class="sun" src="images/icons/sun.svg" alt="">
+        </button>
+
+        <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="apply" target="_blank" rel="noopener noreferrer">
+          Apply Now
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="roadmap-hero">
+      <div class="wrap">
+        <p class="section-label">30-DAY PRACTICAL INTERNSHIP</p>
+
+        <h1>What will you actually do<br><span>in 30 days?</span></h1>
+
+        <p class="roadmap-hero-text">
+          Pick a track and see all eight tasks, the day each one starts
+          and how the difficulty builds from the first task to the last.
+        </p>
+
+        <ul class="roadmap-facts">
+          <li><strong>30</strong> days</li>
+          <li><strong>8</strong> tasks per track</li>
+          <li><strong>2</strong> tracks</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="picker" id="choose-track">
+      <div class="wrap">
+
+        <h2>Choose your track</h2>
+
+        <div class="track-buttons" role="group" aria-label="Internship tracks">
+          <button class="track-button" type="button" data-track="data-analytics" aria-pressed="true">
+            <img src="images/icons/chart.svg" alt="">
+            <span>Data Analytics</span>
+          </button>
+
+          <button class="track-button" type="button" data-track="web-development" aria-pressed="false">
+            <img src="images/icons/code.svg" alt="">
+            <span>Web Development</span>
+          </button>
+        </div>
+
+        <div class="viewing">
+          <p class="viewing-label">Currently viewing</p>
+          <p class="viewing-name" id="currentTrackName">Data Analytics</p>
+          <p class="viewing-note" id="currentTrackNote">8 tasks across 30 days</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="path-section">
+      <div class="wrap">
+
+        <div class="path-head">
+          <h2>Your 30-day path</h2>
+          <p>Each task starts on a set day, and the next one builds on it.</p>
+        </div>
+
+        <ol class="day-path" id="dayPath"></ol>
+
+        <ul class="difficulty-key" aria-label="Difficulty levels">
+          <li>
+            <span class="meter" data-level="1"><i></i><i></i><i></i></span>
+            Beginner
+          </li>
+          <li>
+            <span class="meter" data-level="2"><i></i><i></i><i></i></span>
+            Beginner → Intermediate
+          </li>
+          <li>
+            <span class="meter" data-level="3"><i></i><i></i><i></i></span>
+            Intermediate
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <section class="tasks" id="roadmap-tasks">
+      <div class="wrap">
+
+        <div class="task-list" id="taskList" aria-live="polite"></div>
+
+      </div>
+    </section>
+
+    <section class="roadmap-cta">
+      <div class="wrap">
+
+        <div class="roadmap-cta-box">
+          <h2>Found your track?</h2>
+          <p>Apply through the official TechBridge Internship Application Form.</p>
+
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="apply-button" target="_blank" rel="noopener noreferrer">
+            Apply Now
+            <img src="images/icons/arrow.svg" alt="">
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+
+      <div class="footer-main">
+
+        <div class="footer-brand">
+          <a href="index.html#home" class="footer-logo">
+            <img src="images/techbridge-logo.png" alt="TechBridge">
+          </a>
+
+          <p>Bridging Learning to Real-World Experience</p>
+          <small>By Baselink Services Limited</small>
+        </div>
+
+        <div class="footer-connect">
+          <p class="footer-label">CONNECT WITH US</p>
+
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="images/icons/linkedin.svg" alt="">
+            </a>
+
+            <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="images/icons/facebook.svg" alt="">
+            </a>
+
+            <a href="mailto:techbridgebaslink@gmail.com" aria-label="Email">
+              <img src="images/icons/mail.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-middle">
+        <p class="footer-label">EXPLORE TECHBRIDGE</p>
+
+        <nav class="footer-nav">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="index.html#internship">Internship</a>
+          <a href="internship-roadmap.html">Internship Roadmap</a>
+          <a href="internship-tasks.html">Internship Tasks</a>
+          <a href="internship-roadmap.html">Internship Roadmap</a>
+          <a href="index.html#why">Why TechBridge</a>
+          <a href="index.html#apply">How to Apply</a>
+          <a href="index.html#community">Community</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechBridge. All rights reserved.</p>
+        <p>Baselink Services Limited</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
