@@ -1,0 +1,68 @@
+.nav-dropdown {
+    position: relative;
+    color: var(--text);
+    font-size: .95rem;
+    font-weight: 500
+}
+
+.nav-dropdown summary {
+    cursor: pointer;
+    list-style: none;
+    white-space: nowrap
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+    display: none
+}
+
+.nav-dropdown summary::after {
+    content: '⌄';
+    margin-left: 7px;
+    color: var(--green)
+}
+
+.nav-submenu {
+    position: absolute;
+    top: calc(100% + 20px);
+    left: -18px;
+    width: 210px;
+    padding: 10px 16px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: var(--background);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .16);
+    z-index: 1010
+}
+
+.nav-submenu a {
+    display: block;
+    padding: 11px 3px;
+    white-space: nowrap
+}
+
+.nav-submenu a[aria-current="page"] {
+    color: var(--green);
+    font-weight: 800
+}
+
+[data-theme="dark"] .nav-submenu a[aria-current="page"] {
+    color: var(--aqua)
+}
+
+@media(max-width:900px) {
+    .nav-submenu {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none
+    }
+
+    .nav-dropdown {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .nav-dropdown summary {
+        padding: 2px 0
+    }
+}

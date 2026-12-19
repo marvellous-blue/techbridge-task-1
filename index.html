@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="nav-dropdown.css">
   <script src="script.js" defer></script>
 </head>
 
@@ -29,13 +30,42 @@
       </button>
 
       <nav class="nav" id="primaryNav">
-        <a href="#about">About</a>
-        <a href="programs.html">Programs</a>
-        <a href="#internship">Internship</a>
-        <a href="internship-tasks.html">Internship Tasks</a>
-        <a href="#community">Community</a>
-        <a href="#contact">Contact</a>
-      </nav>
+
+  <a href="index.html#about">About</a>
+
+  <a href="programs.html">Programs</a>
+
+  <details class="nav-dropdown">
+
+    <summary>Internship</summary>
+
+    <div class="nav-submenu">
+
+      <a href="index.html#internship">
+        Overview
+      </a>
+
+      <a href="internship-roadmap.html">
+        Roadmap
+      </a>
+
+      <a href="internship-tasks.html">
+        Internship Tasks
+      </a>
+
+      <a href="challenge-hub.html">
+        Challenge Hub
+      </a>
+
+    </div>
+
+  </details>
+
+  <a href="index.html#community">Community</a>
+
+  <a href="index.html#contact">Contact</a>
+
+</nav>
 
       <div class="actions">
         <button class="theme" id="themeBtn" type="button" aria-label="Change theme">
@@ -520,6 +550,7 @@
           <a href="programs.html">Programs</a>
           <a href="#internship">Internship</a>
           <a href="internship-roadmap.html">Internship Roadmap</a>
+          <a href="challenge-hub.html">Challenge Hub</a>
           <a href="internship-tasks.html">Internship Tasks</a>
           <a href="#why">Why TechBridge</a>
           <a href="#apply">How to Apply</a>
